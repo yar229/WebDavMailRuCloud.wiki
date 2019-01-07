@@ -1,5 +1,7 @@
 WDMRC can encrypt files on the fly, fully transparent to whatever WebDAV client you are using. That means that only encrypted files will be stored in the cloud (along with some service files), and when downloaded, original files will be saved to your device.
 
+XTS AES-256 encryption is used.
+
 ### How to
 To use encryption, you must specify the encryption key in your login information
 1. Add a separator indicator to your login: _example@mail.ru_#**\_MySeparator\_** where:
