@@ -2,6 +2,8 @@ WDMRC is able to receive and execute special commands. WebDAV provides no such f
 
 The default command prefix is `>>` and parameters with spaces must be enclosed **"by quotes"**.
 
+---
+
 ### >>join SHARED_FOLDER_LINK
 Clone shared cloud.mail.ru file/folder to your account
 
