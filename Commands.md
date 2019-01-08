@@ -1,7 +1,7 @@
 WDMRC has ability to execute special commands. WebDAV provides no such feature: the way you can execute commands is "creating" a new folder with a special name (no folder will be actually created, command will be intercepted by WDMRC).
 
 Default command prefix is `>>` and parameters with spaces must be enclosed **"by quotes"**.
-You can override ">>" prefix with your own in `wdmrc.config` file
+You can override `>>` prefix with your own in `wdmrc.config` file
 
 ---
 
