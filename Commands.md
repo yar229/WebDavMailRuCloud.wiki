@@ -27,7 +27,15 @@ If file is already uploaded or present in the cloud, add it by hash without uplo
 Fast delete a file/directory. Only useful if your client deletes each inner item individually, one-by-one.
 
 ### >>share [[/]path]
-Make a file/folder public.
+Make a file/folder public
+    & create `.share.wdmrc` file with public links
+
+### >>sharev [[/]path]
+Make a media file public
+    & create `.share.wdmrc` file with public and direct play links for media playback.
+
+### >>pl [[/]path]
+Create a playlist. Makes a media file public: creates `.m3u8 playlist file`, `.share.wdmrc` file with public and direct play links
 
 ### >>crypt init
 Mark the currently open folder as encrypted. Every file will be encrypted/decrypted on-the-fly and all new sub-directories will also be marked for encryption.
